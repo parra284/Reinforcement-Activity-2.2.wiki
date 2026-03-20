@@ -1,1 +1,1 @@
-# Design Overview
+Describe your connectivity design, including the network type and protocols used.
